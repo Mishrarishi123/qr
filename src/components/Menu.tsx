@@ -5,8 +5,8 @@ const Menu: React.FC = () => {
   const categories = [...new Set(menuData.map((item) => item.category))];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-amber-50 to-white py-10 px-4">
-      <div className="max-w-2xl mx-auto bg-white/80 backdrop-blur-sm shadow-xl rounded-2xl p-6 md:p-10">
+    <div className="   py-10 px-4">
+      <div className="max-w-2xl mx-auto bg-white shadow-xl rounded-2xl p-6 md:p-10">
         {/* Header */}
         <div className="text-center mb-10">
           <h1 className="text-4xl md:text-5xl font-bold text-amber-900 font-serif tracking-tight">
@@ -30,7 +30,7 @@ const Menu: React.FC = () => {
                 .map((item) => (
                   <div
                     key={item.id}
-                    className="flex justify-between items-baseline py-3 border-b border-dashed border-gray-300 hover:bg-amber-50/60 transition-colors duration-150"
+                    className="flex justify-between items-baseline py-3 border-b border-dashed border-gray-300"
                   >
                     <span className="text-lg text-gray-800 font-medium">
                       {item.name}
